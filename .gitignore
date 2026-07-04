@@ -1,0 +1,10 @@
+# stale iteration artifacts
+*.raw.docx
+*.tmp.docx
+report_final.docx
+report.tmp.docx
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*~
